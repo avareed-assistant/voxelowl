@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "voxelowl"
+version = "0.1.0"
+description = "Generate 3D Minecraft-style owl characters with random outfits"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Ava Reed", email = "avareedassistant@gmail.com" }]
+keywords = ["minecraft", "voxel", "3d", "character", "generator", "owl"]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.20.0", "Pillow>=9.0.0", "trimesh>=3.0.0", "pyglet<2"]
+
+[project.scripts]
+voxelowl = "voxelowl.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/avareed-assistant/voxelowl"
